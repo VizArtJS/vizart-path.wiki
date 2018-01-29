@@ -69,6 +69,7 @@ bundling density, must be between [0, 1]. 0.5 by default.
 bundling a dimension
 ## mode
 > from [original doc](https://github.com/syntagmatic/parallel-coordinates)
+
 Toggle the rendering mode. Currently there are two options:
 
 "default" renders instantaneously, but is less responsive with more than ~2000 rows of data
@@ -76,6 +77,7 @@ Toggle the rendering mode. Currently there are two options:
 
 ## dimensions
 > from [original doc](https://github.com/syntagmatic/parallel-coordinates)
+
 If dimensions is specified, sets the quantitative dimensions to be visualized and custom formatting. The format is an object of dimension objects. This will update the xscale domain, but will not trigger re-rendering of lines or axes.
 
 ```javascript
@@ -105,6 +107,7 @@ Dimension attributes include:
 * "yscale": Type of scale to use for the axis(log, linear, ordinal). Reference D3 Scales "index": Integer position for ordering dimensions on the x axis
 ## smoothness
 > from [original doc](https://github.com/syntagmatic/parallel-coordinates)
+
 If double exists, polylines will be rendered with specified amount of curvature. NOTE: sylvester.js is a necessary dependency for this feature.
 
 ```javascript
@@ -113,6 +116,7 @@ parcoords.smoothness(.2);
 
 ## composite
 > from [original doc](https://github.com/syntagmatic/parallel-coordinates)
+
 Change foreground context's globalCompositeOperation
 
 * source-over
