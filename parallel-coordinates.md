@@ -1,6 +1,6 @@
 [<img alt="Parallel Coordinates" src="https://github.com/vizartjs/vizartjs.github.io/blob/master/img/charts/parallel_coordinates.jpg">](https://vizartjs.github.io/parcoords.html)
 
-> 💡  This version of parallel coordinates adds hideAxis, evenScale options and follows vizart's color definitions, compared to syntagmatic's [parallel coordinates](https://github.com/syntagmatic/parallel-coordinates)
+> ![#1589F0](https://placehold.it/15/1589F0/000000?text=+) `#1589F0`  This version of parallel coordinates adds hideAxis, evenScale options and follows vizart's color definitions, compared to syntagmatic's [parallel coordinates](https://github.com/syntagmatic/parallel-coordinates)
 
 * [Quick Reference](#quick-reference)
 * [API](#api)
