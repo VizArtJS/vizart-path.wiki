@@ -117,3 +117,6 @@ Change foreground context's globalCompositeOperation
 * darker
 * xor
 * copy
+
+## animationTime
+How long it takes to flip the axis when you double click. 1000 by default
