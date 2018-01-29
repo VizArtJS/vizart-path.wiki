@@ -1,7 +1,7 @@
 [<img alt="Parallel Coordinates" src="https://github.com/vizartjs/vizartjs.github.io/blob/master/img/charts/parallel_coordinates.jpg">](https://vizartjs.github.io/parcoords.html)
 
 > ![#1589F0](https://placehold.it/15/1589F0/000000?text=+) This version of parallel coordinates adds hideAxis, evenScale options and follows vizart's color definitions, compared to syntagmatic's [parallel coordinates](https://github.com/syntagmatic/parallel-coordinates)
-> 💡 You can pass syntagmatic's [parallel coordinates](https://github.com/syntagmatic/parallel-coordinates)'s config into options'plots. Some of my documentation are copied from the original documentation
+> 💡 You can pass syntagmatic's [parallel coordinates](https://github.com/syntagmatic/parallel-coordinates)'s config into options'plots.
 
 * [Quick Reference](#quick-reference)
 * [API](#api)
@@ -68,12 +68,14 @@ bundling density, must be between [0, 1]. 0.5 by default.
 ## bundleDimension
 bundling a dimension
 ## mode
+> from [original doc](https://github.com/syntagmatic/parallel-coordinates)
 Toggle the rendering mode. Currently there are two options:
 
 "default" renders instantaneously, but is less responsive with more than ~2000 rows of data
 "queue" puts the data in a queue, and renders progressively. This way the user can interact with the chart during rendering.
 
 ## dimensions
+> from [original doc](https://github.com/syntagmatic/parallel-coordinates)
 If dimensions is specified, sets the quantitative dimensions to be visualized and custom formatting. The format is an object of dimension objects. This will update the xscale domain, but will not trigger re-rendering of lines or axes.
 
 ```javascript
@@ -102,6 +104,7 @@ Dimension attributes include:
 * "tickPadding": Pixels to pad the tick title from the innerTickSize
 * "yscale": Type of scale to use for the axis(log, linear, ordinal). Reference D3 Scales "index": Integer position for ordering dimensions on the x axis
 ## smoothness
+> from [original doc](https://github.com/syntagmatic/parallel-coordinates)
 If double exists, polylines will be rendered with specified amount of curvature. NOTE: sylvester.js is a necessary dependency for this feature.
 
 ```javascript
@@ -109,6 +112,7 @@ parcoords.smoothness(.2);
 ```
 
 ## composite
+> from [original doc](https://github.com/syntagmatic/parallel-coordinates)
 Change foreground context's globalCompositeOperation
 
 * source-over
