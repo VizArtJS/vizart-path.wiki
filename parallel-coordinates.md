@@ -86,12 +86,34 @@ If no dimensions are specified, then it returns the currently set dimensions.
 
 Dimension attributes include:
 
-"title": String label for dimension
-"type": Possible values include: string, date and number. Detected types are automatically populated by detectDimensions using d3.parcoords.detectDimensionTypes.
-"ticks": Number of horizontal ticks to include on y axis
-"tickValues": Array of values to display for tick labels
-"orient": Orientation of ticks and tickValues(left or right of axis)
-"innerTickSize": Length of the horizontal ticks in between the top and bottom
-"outerTickSize": Length of the horizontal ticks at the top and bottom
-"tickPadding": Pixels to pad the tick title from the innerTickSize
-"yscale": Type of scale to use for the axis(log, linear, ordinal). Reference D3 Scales "index": Integer position for ordering dimensions on the x axis
+* "title": String label for dimension
+* "type": Possible values include: string, date and number. Detected types are automatically populated by detectDimensions using d3.parcoords.detectDimensionTypes.
+* "ticks": Number of horizontal ticks to include on y axis
+* "tickValues": Array of values to display for tick labels
+* "orient": Orientation of ticks and tickValues(left or right of axis)
+* "innerTickSize": Length of the horizontal ticks in between the top and bottom
+* "outerTickSize": Length of the horizontal ticks at the top and bottom
+* "tickPadding": Pixels to pad the tick title from the innerTickSize
+* "yscale": Type of scale to use for the axis(log, linear, ordinal). Reference D3 Scales "index": Integer position for ordering dimensions on the x axis
+## smoothness
+If double exists, polylines will be rendered with specified amount of curvature. NOTE: sylvester.js is a necessary dependency for this feature.
+
+```javascript
+parcoords.smoothness(.2);
+```
+
+## composite
+Change foreground context's globalCompositeOperation
+
+* source-over
+* source-in
+* source-out
+* source-atop
+* destination-over
+* destination-in
+* destination-out
+* destination-atop
+* lighter
+* darker
+* xor
+* copy
