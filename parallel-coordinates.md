@@ -53,6 +53,9 @@ Default options:
 hide axes. must be an array. Axes that have more than 3000 distinct values will be hidden by default
 ## evenScale
 make every axis take the same scale. e.g. every numerical scale takes scale [0, 100]
+## colorDimension
+dimension that color scale is made upon on.
+
 ## flipAxes
 flip axes
 ## alpha
