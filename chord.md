@@ -3,7 +3,7 @@
 * [API](#api)
 # Quick Reference
 ```javascript
-import { Chord } from 'vizart-path';
+import { chord } from 'vizart-path';
 import 'vizart-path/dist/vizart-path.css';
 
 const options = {
@@ -24,7 +24,7 @@ const _data = [
 	{ importer1: 'U.S.', importer2: 'China', flow1: 132, flow2: 32 }
 ]
 
-const _chart = new Chord('#chart', options);
+const _chart = chord('#chart', options);
 _chart.render(_data);
 ```
 # API
