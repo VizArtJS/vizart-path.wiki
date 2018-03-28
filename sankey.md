@@ -4,7 +4,7 @@
 * [API](#api)
 # Quick Reference
 ```javascript
-import { Sankey } from 'vizart-path';
+import { sankey } from 'vizart-path';
 import 'vizart-path/dist/vizart-path.css';
 
 const options = {
@@ -14,7 +14,7 @@ const options = {
 };
 
 const _data = ...
-const _chart = new Sankey('#chart', options);
+const _chart = sankey('#chart', options);
 _chart.render(_data);
 ```
 # API
