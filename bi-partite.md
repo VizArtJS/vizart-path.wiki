@@ -4,7 +4,7 @@
 * [API](#api)
 # Quick Reference
 ```javascript
-import { BiPartite } from 'vizart-path';
+import { biPartite } from 'vizart-path';
 import 'vizart-path/dist/vizart-path.css';
 
 const options = {
@@ -37,7 +37,7 @@ const options = {
 };
 
 const _data = ...
-const _chart = new BiPartite('#chart', options);
+const _chart = biPartite('#chart', options);
 _chart.render(_data);
 ```
 # API
