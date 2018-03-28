@@ -7,7 +7,7 @@
 * [API](#api)
 # Quick Reference
 ```javascript
-import { ParallelCoordinate } from 'vizart-path';
+import { parallelCoordinate } from 'vizart-path';
 import 'vizart-path/dist/vizart-path.css';
 
 const options = {
@@ -20,7 +20,7 @@ const options = {
 };
 
 const _data = ...
-const _chart = new ParallelCoordinate('#chart', options);
+const _chart = parallelCoordinate('#chart', options);
 _chart.render(_data);
 ```
 # API
