@@ -4,7 +4,7 @@
 * [API](#api)
 # Quick Reference
 ```javascript
-import { StrentchedChord } from 'vizart-path';
+import { strentchedChord } from 'vizart-path';
 import 'vizart-path/dist/vizart-path.css';
 
 const options = {
@@ -23,7 +23,7 @@ const options = {
 };
 
 const _data = ...
-const _chart = new StrentchedChord('#chart', options);
+const _chart = strentchedChord('#chart', options);
 _chart.render(_data);
 ```
 # API
